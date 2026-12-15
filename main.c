@@ -5,7 +5,7 @@ int main()
     printf("enter the two values\n");
     scanf("%d %d",&a,&b);
     swap(&a,&b);
-    printf("the values of a =%d b=%d\n",&a,&b);
+    printf("values of a =%d b=%d\n",&a,&b);
     return 0;
 
 }
